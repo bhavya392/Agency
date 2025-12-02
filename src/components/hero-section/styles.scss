@@ -1,0 +1,36 @@
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: antiquewhite;
+  height: 80vh;
+  padding: 100px 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.7)),
+    url("../../assets/images/BackgroundCam.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  center {
+    .hero-body{
+      max-width: 60%;
+    }
+    h1 {
+      font-size: 45px;
+      color: #fff;
+      font-family: "Libertinus Serif", serif !important;
+    }
+    p {
+      color: gray;
+    }
+    button {
+      border: 1px solid #fff;
+      background-color: transparent;
+      padding: 10px 25px;
+      color: white;
+      border-radius: 25px;
+      &:hover {
+        background-color: black;
+      }
+    }
+  }
+}
